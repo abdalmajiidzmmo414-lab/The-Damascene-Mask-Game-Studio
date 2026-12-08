@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Damascene Mask | Indie Game Studio</title>
+    <meta name="description" content="The Damascene Mask is an independent game studio building dark, atmospheric worlds in Unity 6.">
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Cinzel:wght@700;900&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="brand">
+            <img src="شعار الفريق.png" alt="The Damascene Mask" class="logo-small">
+            <span class="brand-title">THE DAMASCENE MASK</span>
+        </div>
+
+        <button class="menu-toggle" id="mobile-menu-btn" aria-label="Toggle Menu">☰</button>
+
+        <nav class="menu" id="nav-menu">
+            <a href="#home">Home</a>
+            <a href="#featured">Games</a>
+            <a href="#about">Studio</a>
+            <a href="#contact">Contact</a>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="btn-gold">Instagram</a>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <img src="شعار الفريق.png" alt="The Damascene Mask Logo" class="logo-large">
+            <h1>The Damascene Mask</h1>
+            <p>We are an independent game studio , building in Unity 6.</p>
+            <div class="buttons-group">
+                <a href="#featured" class="btn-gold">Plague of the Abyss</a>
+                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="btn-outline">Follow Development</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="featured" class="section">
+        <div class="container">
+            <h2 class="title">What We're Building</h2>
+            <div class="featured-card">
+                <div class="featured-image">
+                    <img src="وباء الهاوية.png" alt="Plague of the Abyss Cover Art">
+                </div>
+                <div class="featured-content">
+                    <span class="tag">In Development</span>
+                    <h3>Plague of the Abyss</h3>
+                    <p class="game-desc">
+                        Step into a decaying world swallowed by a silent, creeping blight. Explore forgotten ruins, survive brutal encounters, and piece together the truth behind the fall.
+                    </p>
+                    <ul class="game-specs">
+                        <li><strong>Genre:</strong> Dark Action / Atmospheric Adventure</li>
+                        <li><strong>Engine:</strong> Unity 6</li>
+                        <li><strong>Platform:</strong> PC</li>
+                    </ul>
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="btn-gold">Watch Devlogs on Instagram →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section bg-darker">
+        <div class="container about-box">
+            <h2 class="title">The Studio</h2>
+            <p>
+                <strong>The Damascene Mask</strong> started with a simple goal: to create dark, memorable games rooted in rich heritage and deliberate gameplay. As a small indie team, every environment, mechanic, and sound is crafted with care.
+            </p>
+            <div class="stats">
+                <div class="stat-item">
+                    <h3>Unity 6</h3>
+                    <span>Built With</span>
+                </div>
+                <div class="stat-item">
+                    <h3>Indie</h3>
+                    <span>Small & Dedicated Team</span>
+                </div>
+                <div class="stat-item">
+                    <h3>Original</h3>
+                    <span>Handcrafted Lore</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <div class="container contact-box">
+            <h2 class="title">Get in Touch</h2>
+            <p>Have a question, press inquiry, or just want to follow our progress? Reach out via email or drop by our Instagram page for regular behind-the-scenes updates.</p>
+            
+            <div class="buttons-group">
+                <a href="mailto:thedamascenemask@gmail.com" class="btn-gold instagram-btn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                        <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                    </svg>
+                    <span>thedamascenemask@gmail.com</span>
+                </a>
+
+                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="btn-outline instagram-btn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                    </svg>
+                    <span>@thedamascenemask</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>© 2026 The Damascene Mask. All rights reserved.</p>
+        <p class="footer-social">
+            <a href="mailto:thedamascenemask@gmail.com">thedamascenemask@gmail.com</a> · 
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+        </p>
+    </footer>
+
+    <script>
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const navMenu = document.getElementById('nav-menu');
+
+        menuBtn.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+
+        document.querySelectorAll('.menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+            });
+        });
+    </script>
+</body>
+</html>
